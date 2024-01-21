@@ -1,0 +1,30 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #f3efe8;
+  color: #1c1915;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+main { width: min(520px, calc(100% - 32px)); margin: 24px auto 48px; }
+h1 { margin: 0 0 8px; }
+canvas {
+  width: 100%;
+  height: auto;
+  background: #fffcf8;
+  border: 1px solid #e4ddd2;
+  border-radius: 8px;
+}
+button {
+  margin-top: 12px;
+  font: inherit;
+  background: #1c1915;
+  color: #fffcf8;
+  border: 0;
+  border-radius: 8px;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+ul { padding-left: 18px; }
+li { margin: 6px 0; }
