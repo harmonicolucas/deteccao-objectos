@@ -5,3 +5,4 @@
 - 2024-01-26: Mostrar o nome ao lado da contagem.
 - 2024-01-31: Voltar a desenhar a mesma cena.
 - 2024-02-01: Conferir tres objectos separados.
+- 2024-02-01: Revisao do mesmo dia.
