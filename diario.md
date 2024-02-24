@@ -19,3 +19,4 @@
 - 2024-02-19: Classificar quadrado, rectangulo e circulo (19/02/2024).
 - 2024-02-20: Desenhar a cena de exemplo (20/02/2024).
 - 2024-02-21: Contar as celulas de cada objecto (21/02/2024).
+- 2024-02-24: Rever o limite entre circulo e quadrado (24/02/2024).
