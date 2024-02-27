@@ -20,3 +20,4 @@
 - 2024-02-20: Desenhar a cena de exemplo (20/02/2024).
 - 2024-02-21: Contar as celulas de cada objecto (21/02/2024).
 - 2024-02-24: Rever o limite entre circulo e quadrado (24/02/2024).
+- 2024-02-27: Mostrar o nome ao lado da contagem (27/02/2024).
