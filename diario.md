@@ -23,3 +23,4 @@
 - 2024-02-27: Mostrar o nome ao lado da contagem (27/02/2024).
 - 2024-03-01: Voltar a desenhar a mesma cena (01/03/2024).
 - 2024-03-04: Conferir tres objectos separados (04/03/2024).
+- 2024-03-04: Revisao do mesmo dia.
