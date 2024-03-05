@@ -24,3 +24,4 @@
 - 2024-03-01: Voltar a desenhar a mesma cena (01/03/2024).
 - 2024-03-04: Conferir tres objectos separados (04/03/2024).
 - 2024-03-04: Revisao do mesmo dia.
+- 2024-03-05: Agrupar celulas ligadas da mesma cor (05/03/2024).
