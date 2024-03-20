@@ -31,3 +31,4 @@
 - 2024-03-13: Rever o limite entre circulo e quadrado (13/03/2024).
 - 2024-03-17: Mostrar o nome ao lado da contagem (17/03/2024).
 - 2024-03-18: Voltar a desenhar a mesma cena (18/03/2024).
+- 2024-03-20: Conferir tres objectos separados (20/03/2024).
