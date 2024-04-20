@@ -50,3 +50,4 @@
 - 2024-04-16: Mostrar o nome ao lado da contagem (16/04/2024).
 - 2024-04-17: Voltar a desenhar a mesma cena (17/04/2024).
 - 2024-04-20: Conferir tres objectos separados (20/04/2024).
+- 2024-04-20: Revisao do mesmo dia.
