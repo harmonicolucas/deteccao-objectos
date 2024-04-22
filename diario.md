@@ -52,3 +52,4 @@
 - 2024-04-20: Conferir tres objectos separados (20/04/2024).
 - 2024-04-20: Revisao do mesmo dia.
 - 2024-04-21: Agrupar celulas ligadas da mesma cor (21/04/2024).
+- 2024-04-22: Classificar quadrado, rectangulo e circulo (22/04/2024).
