@@ -68,3 +68,4 @@
 - 2024-05-15: Mostrar o nome ao lado da contagem (15/05/2024).
 - 2024-05-19: Voltar a desenhar a mesma cena (19/05/2024).
 - 2024-05-20: Conferir tres objectos separados (20/05/2024).
+- 2024-05-20: Revisao do mesmo dia.
