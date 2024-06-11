@@ -79,3 +79,4 @@
 - 2024-06-06: Conferir tres objectos separados (06/06/2024).
 - 2024-06-06: Revisao do mesmo dia.
 - 2024-06-08: Agrupar celulas ligadas da mesma cor (08/06/2024).
+- 2024-06-11: Classificar quadrado, rectangulo e circulo (11/06/2024).
