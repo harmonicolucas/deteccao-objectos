@@ -83,3 +83,4 @@
 - 2024-06-12: Desenhar a cena de exemplo (12/06/2024).
 - 2024-06-15: Contar as celulas de cada objecto (15/06/2024).
 - 2024-06-18: Rever o limite entre circulo e quadrado (18/06/2024).
+- 2024-06-21: Mostrar o nome ao lado da contagem (21/06/2024).
