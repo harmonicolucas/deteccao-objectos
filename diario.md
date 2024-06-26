@@ -86,3 +86,4 @@
 - 2024-06-21: Mostrar o nome ao lado da contagem (21/06/2024).
 - 2024-06-24: Voltar a desenhar a mesma cena (24/06/2024).
 - 2024-06-26: Conferir tres objectos separados (26/06/2024).
+- 2024-06-26: Revisao do mesmo dia.
