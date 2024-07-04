@@ -90,3 +90,4 @@
 - 2024-06-28: Agrupar celulas ligadas da mesma cor (28/06/2024).
 - 2024-06-30: Classificar quadrado, rectangulo e circulo (30/06/2024).
 - 2024-07-02: Desenhar a cena de exemplo (02/07/2024).
+- 2024-07-04: Contar as celulas de cada objecto (04/07/2024).
