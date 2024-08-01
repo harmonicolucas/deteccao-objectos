@@ -105,3 +105,4 @@
 - 2024-07-30: Voltar a desenhar a mesma cena (30/07/2024).
 - 2024-07-31: Conferir tres objectos separados (31/07/2024).
 - 2024-07-31: Revisao do mesmo dia.
+- 2024-08-01: Agrupar celulas ligadas da mesma cor (01/08/2024).
