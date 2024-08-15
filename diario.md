@@ -113,3 +113,4 @@
 - 2024-08-11: Mostrar o nome ao lado da contagem (11/08/2024).
 - 2024-08-14: Voltar a desenhar a mesma cena (14/08/2024).
 - 2024-08-15: Conferir tres objectos separados (15/08/2024).
+- 2024-08-15: Revisao do mesmo dia.
