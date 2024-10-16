@@ -140,3 +140,4 @@
 - 2024-10-11: Mostrar o nome ao lado da contagem (11/10/2024).
 - 2024-10-15: Voltar a desenhar a mesma cena (15/10/2024).
 - 2024-10-16: Conferir tres objectos separados (16/10/2024).
+- 2024-10-16: Revisao do mesmo dia.
