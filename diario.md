@@ -147,3 +147,4 @@
 - 2024-10-29: Contar as celulas de cada objecto (29/10/2024).
 - 2024-11-04: Rever o limite entre circulo e quadrado (04/11/2024).
 - 2024-11-05: Mostrar o nome ao lado da contagem (05/11/2024).
+- 2024-11-11: Voltar a desenhar a mesma cena (11/11/2024).
