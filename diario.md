@@ -161,3 +161,4 @@
 - 2024-12-10: Revisao do mesmo dia.
 - 2024-12-13: Agrupar celulas ligadas da mesma cor (13/12/2024).
 - 2024-12-17: Classificar quadrado, rectangulo e circulo (17/12/2024).
+- 2024-12-23: Desenhar a cena de exemplo (23/12/2024).
