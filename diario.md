@@ -167,3 +167,4 @@
 - 2025-01-06: Mostrar o nome ao lado da contagem (06/01/2025).
 - 2025-01-08: Voltar a desenhar a mesma cena (08/01/2025).
 - 2025-01-12: Conferir tres objectos separados (12/01/2025).
+- 2025-01-12: Revisao do mesmo dia.
