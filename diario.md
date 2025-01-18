@@ -169,3 +169,4 @@
 - 2025-01-12: Conferir tres objectos separados (12/01/2025).
 - 2025-01-12: Revisao do mesmo dia.
 - 2025-01-16: Agrupar celulas ligadas da mesma cor (16/01/2025).
+- 2025-01-18: Classificar quadrado, rectangulo e circulo (18/01/2025).
