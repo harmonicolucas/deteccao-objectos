@@ -171,3 +171,4 @@
 - 2025-01-16: Agrupar celulas ligadas da mesma cor (16/01/2025).
 - 2025-01-18: Classificar quadrado, rectangulo e circulo (18/01/2025).
 - 2025-01-29: Desenhar a cena de exemplo (29/01/2025).
+- 2025-02-02: Contar as celulas de cada objecto (02/02/2025).
