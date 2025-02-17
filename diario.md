@@ -175,3 +175,4 @@
 - 2025-02-04: Rever o limite entre circulo e quadrado (04/02/2025).
 - 2025-02-07: Mostrar o nome ao lado da contagem (07/02/2025).
 - 2025-02-13: Voltar a desenhar a mesma cena (13/02/2025).
+- 2025-02-17: Conferir tres objectos separados (17/02/2025).
