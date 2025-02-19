@@ -177,3 +177,4 @@
 - 2025-02-13: Voltar a desenhar a mesma cena (13/02/2025).
 - 2025-02-17: Conferir tres objectos separados (17/02/2025).
 - 2025-02-17: Revisao do mesmo dia.
+- 2025-02-19: Agrupar celulas ligadas da mesma cor (19/02/2025).
