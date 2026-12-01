@@ -1,11 +1,16 @@
 # Sistema de Deteccao e Classificacao de Objectos
 
-Desenha quadrados, rectangulos e circulos numa grelha, agrupa as celulas ligadas da mesma cor e classifica cada grupo pela forma da caixa e pelo preenchimento.
-
-Abrir `index.html`.
+A grelha, o agrupamento e o classificador estao em pastas separadas. A pagina so mostra o resultado.
 
 ```
-node test_detect.js
+node test/formas.test.js
 ```
+
+Abrir `web/index.html`.
+
+## Documentacao
+
+- [Arquitectura](docs/arquitectura.md)
+- [Algoritmo](docs/algoritmo.md)
 
 Janeiro de 2024 a fevereiro de 2025.

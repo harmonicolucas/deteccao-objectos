@@ -22,13 +22,20 @@ function draw(grid) {
       ctx.fillRect(x * scale, y * scale, scale - 1, scale - 1);
     }
   }
+  var found = detect(grid);
+  var counts = contarRotulos(found);
   var list = document.getElementById("result");
   list.textContent = "";
-  detect(grid).forEach(function (item, index) {
+  found.forEach(function (item, index) {
     var li = document.createElement("li");
     li.textContent = "Objecto " + (index + 1) + ": " + item.label + " (" + item.cells + " celulas)";
     list.appendChild(li);
   });
+  var summary = document.createElement("li");
+  summary.textContent = "Resumo: " + Object.keys(counts).map(function (key) {
+    return counts[key] + " " + key;
+  }).join(", ");
+  list.appendChild(summary);
 }
 
 document.getElementById("again").addEventListener("click", function () {
